@@ -40,4 +40,7 @@ https://publisher.assetstore.unity3d.com/package.html
   - Add video (if needed)
   - Add screenshot 
 - Launch Package Uploader & push the folder you are publishing 
-- 
+- Edit your pacakage before publication: https://publisher.assetstore.unity3d.com/package.html?id=420756
+- Review the presentation on the store
+- If every think is all right publish and let's a comment for reviewer.    
+Ta da 👍 
